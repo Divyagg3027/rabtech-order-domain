@@ -1,0 +1,7 @@
+com\rabtech\order\domain\OrderCancelled.class
+com\rabtech\order\domain\PaymentRecorded.class
+com\rabtech\order\domain\OrderLine.class
+com\rabtech\order\domain\Order.class
+com\rabtech\order\domain\OrderStatus.class
+com\rabtech\order\domain\OrderConfirmed.class
+com\rabtech\order\domain\DomainEvent.class
